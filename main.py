@@ -4,7 +4,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score
-df = pd.read_csv('/dataset_12000_records.csv') 
+df = pd.read_csv('dataset_12000_records.csv') 
 X = df.drop(columns=['Readmitted_30_Days', 'Patient_ID'])
 X = pd.get_dummies(X, drop_first=True)
 y = df['Readmitted_30_Days']
